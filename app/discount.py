@@ -3,5 +3,5 @@ def final_price(amount: int) -> int:
     if amount <= 0:
         raise ValueError("Сумма заказа должна быть положительной")
 
-    discount = 0.05 if amount >= 5000 else 0
+    discount = 0.05 if amount >= 6000 else 0
     return int(amount * (1 - discount))
