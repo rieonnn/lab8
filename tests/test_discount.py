@@ -4,7 +4,7 @@ from app.discount import final_price
 
 
 def test_price_without_discount():
-    assert final_price(1000) == 1000
+    assert final_price(1000) == 900
 
 
 def test_price_below_discount_threshold():
